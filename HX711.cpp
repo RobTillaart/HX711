@@ -215,7 +215,7 @@ float HX711::read_median(uint8_t times)
   }
   _insertSort(samples, times);
   if (times & 0x01) return samples[times/2];
-  return (samples[times/2] + samples[times/2 + 1]) / 2;
+  return (samples[times/2 - 1] + samples[times/2]) / 2;
 }
 
 
