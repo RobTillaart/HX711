@@ -1,7 +1,7 @@
 //
 //    FILE: HX711.cpp
 //  AUTHOR: Rob Tillaart
-// VERSION: 0.6.6
+// VERSION: 0.7.0
 //    DATE: 2019-09-04
 // PURPOSE: Arduino library for HX711 24 bit ADC used for load cells.
 //     URL: https://github.com/RobTillaart/HX711_MP
